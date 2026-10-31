@@ -1,0 +1,450 @@
+{
+  "capturedAt": "2026-10-31T15:42:14.174Z",
+  "note": "Source files were inspected before deletion. Only file identities and hashes are retained; this is not a source-code archive.",
+  "files": [
+    {
+      "path": "src/access-gate.js",
+      "bytes": 1413,
+      "lines": 55,
+      "sha256": "568e69061c40490a65c2d658bec9ab5981d34695491c3d9dc953ff3c126635ff"
+    },
+    {
+      "path": "src/api.js",
+      "bytes": 1822,
+      "lines": 55,
+      "sha256": "609693166f312b81e4516a08c09bd34e04bbff0316293aab993e33e0b2527178"
+    },
+    {
+      "path": "src/library-store.js",
+      "bytes": 7073,
+      "lines": 146,
+      "sha256": "3d720b764908ce54a327fde277f30701e3f9aa2d8bc9d3463cb5ff12a72225a5"
+    },
+    {
+      "path": "src/library-ui.js",
+      "bytes": 7216,
+      "lines": 143,
+      "sha256": "edfcc7da33050d91a5e750d45f1e89ba9fc98694a9d2401edf31e6064dc9804d"
+    },
+    {
+      "path": "src/local-player.js",
+      "bytes": 508,
+      "lines": 17,
+      "sha256": "b4fd1a12e72a79f9ee546a320d973f9d215bf046968c8045eff539ba0738c778"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 12274,
+      "lines": 210,
+      "sha256": "dbf9c146fec56b297d55ea91853ef477c1ff07274085e312e27636fb5696b621"
+    },
+    {
+      "path": "src/media-api.js",
+      "bytes": 5461,
+      "lines": 123,
+      "sha256": "ec0dfc86d5bed98dc9f78438608844d1f461594d7a4a7fb8b982102635a42980"
+    },
+    {
+      "path": "src/media-download.js",
+      "bytes": 3469,
+      "lines": 80,
+      "sha256": "0358eeaa4994be627329965b16d292554490c28f1a1839037401e5d8de6cfcae"
+    },
+    {
+      "path": "src/media-player.js",
+      "bytes": 10525,
+      "lines": 277,
+      "sha256": "7ccbacad06734c9165380e18c018e2d979402e88b5855d2e0df72d2752b575ac"
+    },
+    {
+      "path": "src/music-identity.js",
+      "bytes": 1821,
+      "lines": 34,
+      "sha256": "d6f73d9e8580404619df1d4dd671a4087688aca4ecf2ab50b9aa3fa7f90e7214"
+    },
+    {
+      "path": "src/notice.js",
+      "bytes": 459,
+      "lines": 12,
+      "sha256": "78d06bfedf64ad015a76af6e503210f3c93e09768b10640c3dbf38d8315309a1"
+    },
+    {
+      "path": "src/playback-session.js",
+      "bytes": 10085,
+      "lines": 226,
+      "sha256": "916a2a89783cf22849691688974fb5e4a47bcde8d7757554809b98a22ddfee64"
+    },
+    {
+      "path": "src/recommendation-profile.js",
+      "bytes": 2174,
+      "lines": 36,
+      "sha256": "90f13a3dd5b16d274ff37bd7a0242de109cf522b2d694cb20722e48b653516b3"
+    },
+    {
+      "path": "src/recommendations.js",
+      "bytes": 12799,
+      "lines": 180,
+      "sha256": "df5874866e6bac87c22041e8a51b1464098a167b44fbddb9af60f8b64182a861"
+    },
+    {
+      "path": "src/search-ui.js",
+      "bytes": 10120,
+      "lines": 276,
+      "sha256": "720bb062abaeb7482a66b71974416f255462641f318b783e18302aaafd229526"
+    },
+    {
+      "path": "src/video-card.js",
+      "bytes": 1824,
+      "lines": 42,
+      "sha256": "d00430a1de0b4eb75057e24e550b818bdaaec3840b31401034994d24a51cec64"
+    },
+    {
+      "path": "worker/src/index.js",
+      "bytes": 24900,
+      "lines": 534,
+      "sha256": "3bb69ec4a25aed524bc5bf9b3a9b25918c179f5f9799ebe034a071edfecde149"
+    },
+    {
+      "path": "media-worker/src/direct-stream.js",
+      "bytes": 2716,
+      "lines": 39,
+      "sha256": "e2ea3c23f38a08aaf565dfd1d856b855efae3db819c39f2529de00873e702c68"
+    },
+    {
+      "path": "media-worker/src/index.js",
+      "bytes": 10557,
+      "lines": 201,
+      "sha256": "2398eef9d62677f6001c4b7617a89b76b8923f7eea1ad89ad076b7755d6ec754"
+    },
+    {
+      "path": "media-server/src/cache-manager.js",
+      "bytes": 4898,
+      "lines": 146,
+      "sha256": "dd4309c511c15670689dd51ca3a48268aecbf624a3afed7aee0e3c14428572cc"
+    },
+    {
+      "path": "media-server/src/firebase-media-publisher.js",
+      "bytes": 10228,
+      "lines": 250,
+      "sha256": "06ca5d3a0fcf87cf1a842e1e86663695166afe5387ac3f5ce9370724ad3b0dd3"
+    },
+    {
+      "path": "media-server/src/job-store.js",
+      "bytes": 4742,
+      "lines": 145,
+      "sha256": "c2d0f69e7c8f5ee70803328e763fe86e450a26d9fe0ad54dfeaca12acd84d7ea"
+    },
+    {
+      "path": "media-server/src/media-relay-client.js",
+      "bytes": 7785,
+      "lines": 198,
+      "sha256": "d4f951a2da6853a9b36ba63e450f46be1e01b9290f34459e858c1ad6de0ae132"
+    },
+    {
+      "path": "media-server/src/media-service.js",
+      "bytes": 19465,
+      "lines": 418,
+      "sha256": "e8b060e7d2ad4166273d98b66e222659d9eb7ce2bdc07a20dbed26d2c8b7b266"
+    },
+    {
+      "path": "media-server/src/range-response.js",
+      "bytes": 1570,
+      "lines": 49,
+      "sha256": "f956bd28aefb49af2a252750ab209383ec63d6cd87bda83a16531364b38d7cdf"
+    },
+    {
+      "path": "media-server/src/search-relay-client.js",
+      "bytes": 2823,
+      "lines": 79,
+      "sha256": "88aa8e701e7a68ea7c70ff2bd91748298a833704339ec09175da7cb75b9b1f2f"
+    },
+    {
+      "path": "media-server/src/search-service.js",
+      "bytes": 8841,
+      "lines": 204,
+      "sha256": "eefcb2d7536f336c395882cd9d0ef739933b3fe2f7118378ec42b32f496c32c6"
+    },
+    {
+      "path": "media-server/src/server.js",
+      "bytes": 13863,
+      "lines": 325,
+      "sha256": "2f301ee0e3e82526d10befba86f3ea79c95c745243b008bbfe1d478909e19a40"
+    },
+    {
+      "path": "media-server/src/source-download.js",
+      "bytes": 3677,
+      "lines": 73,
+      "sha256": "ee6620035273cc90572f396f98245977e3f95bc9847d96b1484fcfd703aa0f9b"
+    },
+    {
+      "path": "scripts/browser-gas-smoke.mjs",
+      "bytes": 9533,
+      "lines": 116,
+      "sha256": "5280e4ba79eb567d50c631f12d9825ce2a619230894211aa56daa695eb381f91"
+    },
+    {
+      "path": "scripts/browser-smoke.mjs",
+      "bytes": 15125,
+      "lines": 196,
+      "sha256": "f1e695efd519d0877dba8082e3ca7edf74a4e4f3889cfb01b066a65fd57ff91e"
+    },
+    {
+      "path": "scripts/build-gas.mjs",
+      "bytes": 2346,
+      "lines": 66,
+      "sha256": "f7427decf904a699b6a986dfe7dd0d2679c20f073987e925711a3470bd1fc1d1"
+    },
+    {
+      "path": "scripts/install-media-autostart.ps1",
+      "bytes": 3245,
+      "lines": 47,
+      "sha256": "2760a167b24c245c45a00a51fb9d41ea479607112ba31ab7acdc43760a2d155e"
+    },
+    {
+      "path": "scripts/manage-media.ps1",
+      "bytes": 4933,
+      "lines": 78,
+      "sha256": "c5d3a150512759be48e62d9f9754b03cb62d2f0458e8333b42d92a1a3f6d8d90"
+    },
+    {
+      "path": "scripts/measure-playback.mjs",
+      "bytes": 3753,
+      "lines": 60,
+      "sha256": "0cba031faf206465790883f6bb8ace7875b303131c376f121dd72dc998ecf0b5"
+    },
+    {
+      "path": "scripts/media-startup-watchdog.ps1",
+      "bytes": 3182,
+      "lines": 69,
+      "sha256": "1d13af6a37274d498b2550ba5119e97232c8117f8b7cbfc95c8488a02ce44137"
+    },
+    {
+      "path": "scripts/media-supervisor.mjs",
+      "bytes": 20381,
+      "lines": 506,
+      "sha256": "ccd05a7e5e9c2e1280ac3cbf0cccc9985163af6183842b168a05c242bf50912a"
+    },
+    {
+      "path": "scripts/start-media-tunnel.ps1",
+      "bytes": 9764,
+      "lines": 182,
+      "sha256": "a16cac5e91c733acc999a8ab5818dfd77da01048afb801909d6aa5e6d619d699"
+    },
+    {
+      "path": "scripts/stop-media-tunnel.ps1",
+      "bytes": 2257,
+      "lines": 30,
+      "sha256": "a7f3dd199d25924e8bf0c5ac390c24300d0eac83c9566637e1f1a38a3b377989"
+    },
+    {
+      "path": "scripts/uninstall-media-autostart.ps1",
+      "bytes": 821,
+      "lines": 20,
+      "sha256": "562add30b783b5d925dc6c550c2398d6a50e48e6f28a713648e18a09effe2c8b"
+    },
+    {
+      "path": "gas/appsscript.json",
+      "bytes": 203,
+      "lines": 11,
+      "sha256": "1fc4a756b3b019888eb433ee578a59fecd90b60e234b4a863bc6aafb2a0d8762"
+    },
+    {
+      "path": "gas/Code.js",
+      "bytes": 176,
+      "lines": 6,
+      "sha256": "0bd33ba3e22a9188d8ebeb7fe53973b0151bcea690ac6ffe28971aae96412cc4"
+    },
+    {
+      "path": "gas/Index.html",
+      "bytes": 2740892,
+      "lines": 107,
+      "sha256": "d8af0b11992791a5e20db20a5f6f4620735855ceec01373ea358e22a654d1e3d"
+    },
+    {
+      "path": "transport-spike/src/index.js",
+      "bytes": 4007,
+      "lines": 90,
+      "sha256": "9cb0166f7ac35144366e7dc87ed703b388cbd882f2522955d321d22ea5f36504"
+    },
+    {
+      "path": "transport-spike/src/page.js",
+      "bytes": 7314,
+      "lines": 32,
+      "sha256": "23ad06aedb8affd0409ebcf4483abe8a949244653d6d2afc32798405c5625bac"
+    },
+    {
+      "path": "transport-spike/src/presign.js",
+      "bytes": 2398,
+      "lines": 50,
+      "sha256": "7c100f8d847d67a88892dd1f5920f2dfec26b07e7352c56f9a2612f6af397d64"
+    },
+    {
+      "path": "transport-spike/src/range.js",
+      "bytes": 1135,
+      "lines": 24,
+      "sha256": "28ac05d47468b7a70fc8063338074c1018850cf84e1dd78d27b34f1d2959e0b3"
+    },
+    {
+      "path": "tests/autostart-install.test.js",
+      "bytes": 7488,
+      "lines": 156,
+      "sha256": "4c96acb895407f44650ec8ea0879b2c00b151eade15c2c0c19c9f95896fe01a0"
+    },
+    {
+      "path": "tests/firebase-media-publisher.test.js",
+      "bytes": 7581,
+      "lines": 167,
+      "sha256": "afa3dd2e6bef9d99adbca3d9fe2aeebcc229698423aa3975094d2cc01dec84ca"
+    },
+    {
+      "path": "tests/gas-frontend.test.js",
+      "bytes": 3605,
+      "lines": 86,
+      "sha256": "f7b44872b96bddfcf8b3d25e2f14328dd47b5380bd6291c658101ba51c8851f8"
+    },
+    {
+      "path": "tests/media-backend.test.js",
+      "bytes": 40452,
+      "lines": 898,
+      "sha256": "1bea35df668be0a7fe897a175ae54a5da6649fe20b1eed30654eebd6b051744f"
+    },
+    {
+      "path": "tests/media-control-worker.test.js",
+      "bytes": 12359,
+      "lines": 220,
+      "sha256": "f402d241e8df6667e4f601b5b1d65d764187addf375caef541b1dcb5cf55bb49"
+    },
+    {
+      "path": "tests/media-frontend.test.js",
+      "bytes": 13615,
+      "lines": 316,
+      "sha256": "4eadac20a1b7dc1f8f5afc0736e6522255823f22316792d8cf673b0ed3932dd6"
+    },
+    {
+      "path": "tests/media-relay-client.test.js",
+      "bytes": 5708,
+      "lines": 115,
+      "sha256": "b007e93676bdddc5ad255b13768b3181e3c998e1debf96b770fc46f0931cc275"
+    },
+    {
+      "path": "tests/media-transport-spike.test.js",
+      "bytes": 5960,
+      "lines": 140,
+      "sha256": "67aeb95992694822254014f7f16536e19bbdfbed92835656236c1ef8e8f4059a"
+    },
+    {
+      "path": "tests/pagination.test.js",
+      "bytes": 32230,
+      "lines": 861,
+      "sha256": "93627f41edd302422294ed6ba04df8ca4e930be4d6aae4b6ebec0e0d2b7d2c18"
+    },
+    {
+      "path": "tests/playback-features.test.js",
+      "bytes": 19896,
+      "lines": 294,
+      "sha256": "0b8d384a17202f705f0780310e9f374dcbc50fbbbfee6fc3877df32a6f9da983"
+    },
+    {
+      "path": "tests/recommendation-profile.test.js",
+      "bytes": 1616,
+      "lines": 22,
+      "sha256": "dab31d881dfe1fc26e80532c0d27e3d24266448875811056f8955fab6155bf0d"
+    },
+    {
+      "path": "tests/recommendations.test.js",
+      "bytes": 10837,
+      "lines": 167,
+      "sha256": "c337a6d634accca932f3b4638563dd6eff8aa461c2c6ff7d55a6dd19626744bc"
+    },
+    {
+      "path": "tests/source-download.test.js",
+      "bytes": 5953,
+      "lines": 100,
+      "sha256": "9fcf1ec60b4ee763a3d79dddcd512ea3ca5d6a352b4751aee3512042223b7ec1"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-29-search-yt-dlp-fallback.md",
+      "bytes": 11928,
+      "lines": 228,
+      "sha256": "6b5c767c06ff1d390340f2a9b474cbbe51b13ba3b860291968c3d48e3da344af"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-01-firebase-media-playback.md",
+      "bytes": 6457,
+      "lines": 125,
+      "sha256": "f506bfc51fb8cb0a4fc988efc0adf612503d541771834abc77d7b942e0c1f368"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-29-search-yt-dlp-fallback-design.md",
+      "bytes": 6780,
+      "lines": 66,
+      "sha256": "653f716c520bd230c0b1d9bb6d71bacca73e5077097df126123ca949b1bb6638"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-01-firebase-media-playback-design.md",
+      "bytes": 4046,
+      "lines": 40,
+      "sha256": "faf2117cf0a4204b25219709978628eec3fb24efe2518d8645685451c57bebd7"
+    },
+    {
+      "path": "functions/index.js",
+      "bytes": 3073,
+      "lines": 86,
+      "sha256": "d016a3e3555abfdaf04e7eec357df54e2e34115b0d28f558142bed7b62e92ba2"
+    },
+    {
+      "path": "functions/package.json",
+      "bytes": 256,
+      "lines": 16,
+      "sha256": "280139f005260167c6e4b6b3a6db235075764d5b7c5fb4687189cae3c677f309"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10057,
+      "lines": 139,
+      "sha256": "e65dcc98b4557c22b21215c43b9e35e38b7b7f1268f7dc3c6b8d6873f253c9ec"
+    },
+    {
+      "path": "package.json",
+      "bytes": 617,
+      "lines": 23,
+      "sha256": "0fb5c6f391f9900fba6c4e2df3f663fcb4133eb3753e9652ce2c5d29fee50afe"
+    },
+    {
+      "path": "firebase.json",
+      "bytes": 882,
+      "lines": 36,
+      "sha256": "77759b0fe88ef3b53f14e7a47ab704aac1ceb558c5e0c2be6930df0456886a75"
+    },
+    {
+      "path": ".firebaserc",
+      "bytes": 216,
+      "lines": 15,
+      "sha256": "44e0c7204e7fb86794bd62b934cdee405583c32cdcfa192c706b43d1b14ef56f"
+    },
+    {
+      "path": "worker/wrangler.jsonc",
+      "bytes": 546,
+      "lines": 25,
+      "sha256": "8609c94aea8989d1934b4556c393d1f6f8e43ceffb898251dfabc25faa12db8a"
+    },
+    {
+      "path": "media-worker/wrangler.jsonc",
+      "bytes": 496,
+      "lines": 26,
+      "sha256": "60b7b9b875261413f1a5edb991eb7854234376eb2f65af8f3ea8464721ef9d9f"
+    },
+    {
+      "path": "transport-spike/wrangler.jsonc",
+      "bytes": 566,
+      "lines": 22,
+      "sha256": "c63b4f69f4ba473109f0a27bf653cd317a81413df0468254139e358c7ca2679e"
+    },
+    {
+      "path": "media-hosting/firebase.json",
+      "bytes": 777,
+      "lines": 40,
+      "sha256": "0fd3bf20bb274fd3768151b1fd2c3b5e81245a2e76b18e74b7da4aef60b63ef4"
+    }
+  ]
+}

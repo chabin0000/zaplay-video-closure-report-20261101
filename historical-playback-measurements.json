@@ -1,0 +1,36 @@
+{
+  "kind": "historical, not rerun at closure",
+  "measurement": "GAS user click to first decoded video frame",
+  "rows": [
+    {
+      "videoId": "Vpg9yizPP_g",
+      "durationSeconds": 596.497415,
+      "beforeMs": 30739,
+      "afterMs": 7530,
+      "cache": "cold",
+      "withinTenSeconds": true,
+      "afterMeasuredAt": "2026-09-29T16:04:12.599Z",
+      "beforeMeasuredAt": "2026-09-29T15:54:12.108Z"
+    },
+    {
+      "videoId": "on21u4BsuK0",
+      "durationSeconds": 596.567075,
+      "beforeMs": 11902,
+      "afterMs": 8417,
+      "cache": "cold",
+      "withinTenSeconds": true,
+      "afterMeasuredAt": "2026-09-29T16:04:49.695Z",
+      "beforeMeasuredAt": "2026-09-29T15:56:52.555Z"
+    },
+    {
+      "videoId": "aqz-KE-bpKQ",
+      "durationSeconds": 634.62458,
+      "beforeMs": 7567,
+      "afterMs": 7133,
+      "cache": "cold",
+      "withinTenSeconds": true,
+      "afterMeasuredAt": "2026-09-29T16:05:12.066Z",
+      "beforeMeasuredAt": "2026-09-29T15:53:26.799Z"
+    }
+  ]
+}
