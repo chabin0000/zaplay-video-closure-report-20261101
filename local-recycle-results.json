@@ -1,0 +1,115 @@
+[
+  {
+    "name": ".firebase",
+    "recycled": true
+  },
+  {
+    "name": ".git",
+    "recycled": false,
+    "error": "Exception calling \"DeleteDirectory\" with \"4\" argument(s): \"Attempted to perform an unauthorized operation.\""
+  },
+  {
+    "name": ".runtime",
+    "recycled": true
+  },
+  {
+    "name": ".superpowers",
+    "recycled": true
+  },
+  {
+    "name": ".wrangler",
+    "recycled": true
+  },
+  {
+    "name": "dist",
+    "recycled": true
+  },
+  {
+    "name": "docs",
+    "recycled": true
+  },
+  {
+    "name": "functions",
+    "recycled": true
+  },
+  {
+    "name": "gas",
+    "recycled": true
+  },
+  {
+    "name": "media-hosting",
+    "recycled": true
+  },
+  {
+    "name": "media-server",
+    "recycled": true
+  },
+  {
+    "name": "media-worker",
+    "recycled": true
+  },
+  {
+    "name": "node_modules",
+    "recycled": true
+  },
+  {
+    "name": "public",
+    "recycled": true
+  },
+  {
+    "name": "scripts",
+    "recycled": true
+  },
+  {
+    "name": "src",
+    "recycled": true
+  },
+  {
+    "name": "tests",
+    "recycled": true
+  },
+  {
+    "name": "transport-spike",
+    "recycled": true
+  },
+  {
+    "name": "worker",
+    "recycled": true
+  },
+  {
+    "name": ".env.production.local",
+    "recycled": true
+  },
+  {
+    "name": ".firebaserc",
+    "recycled": true
+  },
+  {
+    "name": ".gitignore",
+    "recycled": true
+  },
+  {
+    "name": "firebase.json",
+    "recycled": true
+  },
+  {
+    "name": "index.html",
+    "recycled": true
+  },
+  {
+    "name": "package.json",
+    "recycled": true
+  },
+  {
+    "name": "pnpm-lock.yaml",
+    "recycled": true
+  },
+  {
+    "name": "pnpm-workspace.yaml",
+    "recycled": true
+  },
+  {
+    "name": "README.md",
+    "recycled": true
+  }
+]

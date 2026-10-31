@@ -1,0 +1,241 @@
+{
+  "verifiedAt": "2026-10-31T15:51:23.311Z",
+  "timeZone": "Asia/Seoul",
+  "workers": {
+    "chabin-video-search-api": {
+      "present": false,
+      "durableObjectNamespaces": 0
+    },
+    "chabin-video-media-control": {
+      "present": false,
+      "durableObjectNamespaces": 0
+    }
+  },
+  "projects": {
+    "chabin-video-search-ddf493": {
+      "status": 200,
+      "lifecycleState": "DELETE_REQUESTED"
+    },
+    "zaplay-media-20260901": {
+      "status": 200,
+      "lifecycleState": "DELETE_REQUESTED"
+    }
+  },
+  "publicEndpoints": [
+    {
+      "url": "https://zaplayvideo.web.app/",
+      "status": 404,
+      "siteNotFound": true,
+      "appPlayerPresent": false,
+      "workerNotFound": true
+    },
+    {
+      "url": "https://chabin-video-search-ddf493.web.app/",
+      "status": 404,
+      "siteNotFound": true,
+      "appPlayerPresent": false,
+      "workerNotFound": true
+    },
+    {
+      "url": "https://zaplay-media-20260901.web.app/",
+      "status": 404,
+      "siteNotFound": true,
+      "appPlayerPresent": false,
+      "workerNotFound": true
+    },
+    {
+      "url": "https://chabin-video-search-api.suhang-moa-2026.workers.dev/api/search?q=closure-check",
+      "status": 404,
+      "siteNotFound": true,
+      "appPlayerPresent": false,
+      "workerNotFound": true
+    },
+    {
+      "url": "https://chabin-video-media-control.suhang-moa-2026.workers.dev/healthz",
+      "status": 404,
+      "siteNotFound": true,
+      "appPlayerPresent": false,
+      "workerNotFound": true
+    },
+    {
+      "url": "https://script.google.com/macros/s/AKfycbwZxx2g_EzRWZkU9dAbPFfT_IDdCAM8mkaLagM7xheBan6sBoLli82EJUZfe14_v8Vy/exec",
+      "status": 404,
+      "siteNotFound": false,
+      "appPlayerPresent": false,
+      "workerNotFound": false
+    }
+  ],
+  "searchCachePresent": false,
+  "gasSourceStatus": 404,
+  "operations": [
+    {
+      "at": "2026-10-31T15:48:14.145Z",
+      "kind": "cf-dependency-check",
+      "endpoint": "target references",
+      "result": {
+        "checked": 6,
+        "references": []
+      }
+    },
+    {
+      "at": "2026-10-31T15:48:46.468Z",
+      "kind": "cf",
+      "endpoint": "/workers/scripts/chabin-video-search-api",
+      "result": {
+        "status": 200,
+        "result": {
+          "id": "8b1d4d4272f4486fb1fa74ecc32289a0"
+        },
+        "success": true,
+        "errors": [],
+        "messages": []
+      }
+    },
+    {
+      "at": "2026-10-31T15:48:47.11Z",
+      "kind": "cf",
+      "endpoint": "/workers/scripts/chabin-video-media-control",
+      "result": {
+        "status": 200,
+        "result": {
+          "id": "124fae50ae2a4e72a85c5efbbd7eb08e"
+        },
+        "success": true,
+        "errors": [],
+        "messages": []
+      }
+    },
+    {
+      "at": "2026-10-31T15:48:47.486Z",
+      "kind": "cf",
+      "endpoint": "/storage/kv/namespaces/ba00d14086c44a13b3872735a7123e1e",
+      "result": {
+        "status": 200,
+        "result": null,
+        "errors": [],
+        "messages": [],
+        "success": true
+      }
+    },
+    {
+      "at": "2026-10-31T15:48:51.646Z",
+      "kind": "gas",
+      "endpoint": "https://script.googleapis.com/v1/projects/1wAw1k-XabyGgq3JZrE3SXaaeMnQcWpvtETVH5jWLfZ6uhCQpttTJO_Qb/deployments/AKfycbwZxx2g_EzRWZkU9dAbPFfT_IDdCAM8mkaLagM7xheBan6sBoLli82EJUZfe14_v8Vy",
+      "result": {
+        "status": 200
+      }
+    },
+    {
+      "at": "2026-10-31T15:48:54.749Z",
+      "kind": "gas",
+      "endpoint": "https://script.googleapis.com/v1/projects/1wAw1k-XabyGgq3JZrE3SXaaeMnQcWpvtETVH5jWLfZ6uhCQpttTJO_Qb/deployments/AKfycbzlpsPnLxdy5YFmZNGBHGvbaxh4ZpiNQMogLUnc-6w",
+      "result": {
+        "status": 400,
+        "error": {
+          "code": 400,
+          "message": "Read-only deployments may not be deleted.",
+          "status": "INVALID_ARGUMENT",
+          "details": [
+            {
+              "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+              "locale": "en",
+              "message": "Read-only deployments may not be deleted."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at": "2026-10-31T15:49:29.714Z",
+      "kind": "google",
+      "endpoint": "https://firebasehosting.googleapis.com/v1beta1/projects/chabin-video-search-ddf493/sites/zaplayvideo",
+      "result": {
+        "status": 200
+      }
+    },
+    {
+      "at": "2026-10-31T15:49:41.188Z",
+      "kind": "hosting-purge-default",
+      "endpoint": "chabin-video-search-ddf493",
+      "result": {
+        "versionsFound": 13,
+        "deleted": 13,
+        "failed": []
+      }
+    },
+    {
+      "at": "2026-10-31T15:49:45.3Z",
+      "kind": "hosting-purge-default",
+      "endpoint": "zaplay-media-20260901",
+      "result": {
+        "versionsFound": 311,
+        "deleted": 2,
+        "failed": []
+      }
+    },
+    {
+      "at": "2026-10-31T15:50:43.373Z",
+      "kind": "close-project",
+      "endpoint": "chabin-video-search-ddf493",
+      "result": {
+        "keys": [
+          {
+            "name": "Video Search YouTube API Key",
+            "status": 200,
+            "operation": "operations/akmf.p12-1065237336075-bab3af25-3eb5-42c0-be1a-7bbcfaf061c6"
+          },
+          {
+            "name": "Browser key (auto created by Firebase)",
+            "status": 200,
+            "operation": "operations/akmf.p12-1065237336075-4354f754-894a-4915-baa3-76ada693e200"
+          }
+        ],
+        "deleteStatus": 200,
+        "afterStatus": 200,
+        "lifecycleState": "DELETE_REQUESTED"
+      }
+    },
+    {
+      "at": "2026-10-31T15:50:47.855Z",
+      "kind": "close-project",
+      "endpoint": "zaplay-media-20260901",
+      "result": {
+        "keys": [
+          {
+            "name": "Browser key (auto created by Firebase)",
+            "status": 200,
+            "operation": "operations/akmf.p12-783862793992-46b8c50d-1527-4962-830e-902f963bf46d"
+          }
+        ],
+        "deleteStatus": 200,
+        "afterStatus": 200,
+        "lifecycleState": "DELETE_REQUESTED"
+      }
+    }
+  ],
+  "gasPermanentDeletion": {
+    "method": "Google Drive connector delete_file",
+    "success": true
+  },
+  "local": {
+    "managerBuildSucceeded": true,
+    "sourceFoldersPresent": false,
+    "managerTestsPassed": 34,
+    "startupLauncherLogPresent": false,
+    "remainingTopLevelItems": [
+      ".git"
+    ],
+    "checkedAt": "2026-10-31T15:57:11.7064785Z",
+    "permanentDeletion": "blocked by automatic approval policy",
+    "originalFileCount": 32963,
+    "startupLauncherPresent": false,
+    "recycleSuccessfulItems": 27,
+    "recycleFailedItems": 1,
+    "managerVideoEntryRemoved": true,
+    "originalLogicalBytes": 43500362864,
+    "remainingFiles": 1512,
+    "remainingLogicalBytes": 22060652072,
+    "remainingGitContents": "Codex internal capture ref, 1474 loose objects and 19 temporary garbage files; original copies may remain",
+    "gitDeletion": "denied by Windows ACL: current execution group has read/execute access"
+  }
+}

@@ -4,7 +4,7 @@
 대상: 로컬 폴더 `유튜브 짭`의 Independent Video Search Prototype / ZAPLAY VIDEO  
 목적: 서비스가 어떻게 구성되고 작동했는지 설명하고, 운영 종료 결과를 남긴다.
 
-> 이 저장소는 서비스 종료 기록을 보관한다. 실제 소스 코드, 실행 환경, 영상 파일, 인증 정보의 백업 저장소가 아니다. 최종 폐쇄 상태는 [종료 기록](CLOSURE.md), 검증 근거는 [증거 목록](EVIDENCE.md)에서 확인한다.
+> 이 저장소는 서비스 종료 기록을 보관한다. 온라인 서비스는 폐쇄했고 로컬 실행 경로의 소스·영상·도구는 휴지통으로 이동했다. 전용 Google Cloud 프로젝트는 삭제 예약 상태이며, 원래 폴더의 `.git`에는 권한 문제로 내부 스냅샷·객체 등 약 22.1GB가 남아 있어 완전 삭제는 미완료다. 실제 소스 코드, 실행 환경, 영상 파일, 인증 정보는 이 보고서 저장소에 보관하지 않는다. 최종 상태는 [종료 기록](CLOSURE.md), 검증 근거는 [증거 목록](EVIDENCE.md)에서 확인한다.
 
 ## 1. 이 사이트가 하던 일
 
@@ -235,7 +235,7 @@ PC가 받은 임시 터널 주소는 runtime 파일과 검색 KV의 runtime 키�
 | Google API key | Video Search YouTube API Key | 첫 프로젝트의 YouTube 전용 제한 키 메타데이터 조회 |
 | R2 실험 Worker | `chabin-video-media-spike` | 현재 Worker 목록에 없음 |
 | R2 | 계정 조회 | API가 R2 활성화 필요로 응답하여 현재 버킷 목록 확인 불가 |
-| Git | 원래 프로젝트 | 원격 저장소 없음, 최초 커밋 전 상태 |
+| Git | 원래 프로젝트 | 원격 저장소 없음, 사용자 브랜치는 최초 커밋 전; Codex 내부 snapshot ref와 객체는 존재 |
 
 R2 실험 코드가 남아 있다는 이유만으로 실제 R2 버킷이나 운영 영상 저장소가 존재했다고 단정하지 않았다. 관련 Worker는 현재 목록에 없고 R2 API는 `Please enable R2 through the Cloudflare Dashboard`를 반환했다. 서비스 종료에 R2를 새로 활성화할 필요는 없다.
 
